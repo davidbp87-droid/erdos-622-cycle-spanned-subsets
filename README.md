@@ -1,4 +1,4 @@
-# Erdős problem #622 — exact cycle-spanned minima for n=2,3,4,5
+# Erdős problem #622 — exact cycle-spanned minima for n=2,3,4,5,6
 
 **Finite partial result only.** #622 is already resolved
 asymptotically (below); this package claims no asymptotic result and
@@ -28,13 +28,22 @@ of the number of cycle-spanned subsets. Exact values
 (`data/reps.txt`, all complement isomorphism types):
 
 - m(2)=5 (of 16 subsets), m(3)=30 (of 64), m(4)=137 (of 256),
-  m(5)=566 (of 1024).
+  m(5)=566 (of 1024), m(6)=2466 (of 4096).
 
 The n=5 minimum is attained when the complement is K4 + K_{3,3}
-(rep 2 in `data/reps.txt`, 566; next type 621). Upper-bound
-witnesses only (optimality not claimed, `data/upper_bounds.csv`):
-m(6)<=2961 (of 4096), m(7)<=13506 (of 16384), from circulant
-complements with jumps {1,2} resp. {1,2,7}.
+(rep 2 in `data/reps.txt`, 566; next type 621). The m(6) value and the
+improved upper bound m(7)<=10197 (of 16384) come from the Erdős Problem
+a Day review of 2026-12-27 (submission otjg56), which enumerated all
+1547 complement types for n=6; that exactness is cited to the reviewer,
+not independently reproduced here. What is verified here
+(`code/pattern622.c`, log `logs/pattern622.log`) is the attaining /
+upper-bound construction: n-1 independent vertices joined to all of a
+2-regular graph on the remaining n+1 vertices (a triangle plus a
+4-cycle for n=6, giving exactly 2466 cycle-spanned subsets, so
+m(6)<=2466; a triangle plus a 5-cycle for n=7, giving 10197, so
+m(7)<=10197; the same pattern with two triangles gives m(5)<=566,
+matching the exact value above). These supersede the earlier circulant
+upper bounds m(6)<=2961, m(7)<=13506 in `data/upper_bounds.csv`.
 
 ## Method
 
@@ -60,7 +69,7 @@ logic (declared); its labelled total and type count are printed in
 
     ./run.sh
 
-Planned URL: https://github.com/davidbp87-droid/erdos-622-cycle-spanned-subsets
+Repository: https://github.com/davidbp87-droid/erdos-622-cycle-spanned-subsets
 
 ## Disclosure
 

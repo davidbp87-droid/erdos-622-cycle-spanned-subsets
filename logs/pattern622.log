@@ -1,0 +1,7 @@
+a=4 cycles: 3 3 N=10 degrees: 6 6 6 6 6 6 6 6 6 6 spanned=566 of 1024
+a=5 cycles: 3 4 N=12 degrees: 7 7 7 7 7 7 7 7 7 7 7 7 spanned=2466 of 4096
+a=5 cycles: 7 N=12 degrees: 7 7 7 7 7 7 7 7 7 7 7 7 spanned=2580 of 4096
+a=6 cycles: 3 5 N=14 degrees: 8 8 8 8 8 8 8 8 8 8 8 8 8 8 spanned=10197 of 16384
+a=6 cycles: 4 4 N=14 degrees: 8 8 8 8 8 8 8 8 8 8 8 8 8 8 spanned=10315 of 16384
+a=6 cycles: 8 N=14 degrees: 8 8 8 8 8 8 8 8 8 8 8 8 8 8 spanned=10510 of 16384
+K5 control spanned=16 expected 16
