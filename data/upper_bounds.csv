@@ -1,0 +1,3 @@
+n,vertices,degree,complement_jumps,cycle_spanned,total_subsets
+6,12,7,1;2,2961,4096
+7,14,8,1;2;7,13506,16384

@@ -1,0 +1,15 @@
+{'n': 6, 'vertices': 12, 'degree': 7, 'complement_jumps': '1;2', 'cycle_spanned': 2961, 'total_subsets': 4096}
+{'n': 7, 'vertices': 14, 'degree': 8, 'complement_jumps': '1;2;7', 'cycle_spanned': 13506, 'total_subsets': 16384}
+N=4 reps=1 min=5 total_labelled=1
+N=6 reps=1 min=30 total_labelled=15
+N=8 reps=3 min=137 total_labelled=3507
+N=10 reps=21 min=566 total_labelled=11180820
+python labelled recount N=4: 1
+python labelled recount N=6: 15
+python labelled recount N=8: 3507
+upper bounds: [{'n': '6', 'vertices': '12', 'degree': '7', 'complement_jumps': '1;2', 'cycle_spanned': '2961', 'total_subsets': '4096'}, {'n': '7', 'vertices': '14', 'degree': '8', 'complement_jumps': '1;2;7', 'cycle_spanned': '13506', 'total_subsets': '16384'}]
+N=4 reps=1 min=5 total_labelled=1
+N=6 reps=1 min=30 total_labelled=15
+N=8 reps=3 min=137 total_labelled=3507
+negative control detected tampering
+PASS
